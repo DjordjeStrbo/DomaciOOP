@@ -1,0 +1,28 @@
+package Calculator;
+import java.util.Scanner;
+public class Calculator 
+{
+	 public static void main(String[] args) 
+	 {
+		  double a = 24;
+	      double b = 12;
+	      
+	      Scanner scanner = new Scanner(System.in);
+	      char operacija = scanner.nextLine().trim().charAt(0);
+		 
+	      double rezultat = 1;
+	      
+	      if (operacija == '+') {
+	            rezultat = a + b;
+	        } else if (operacija == '-') {
+	            rezultat = a - b;
+	        } else if (operacija == '*') {
+	            rezultat = a * b;
+	        } else if (operacija == '/') {
+	        	rezultat = a / b;
+	    	} 
+	      System.out.println(rezultat);
+	 }
+	 
+}
+
